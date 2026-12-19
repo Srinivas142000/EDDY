@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:44:14Z",
+  "updated": "2026-12-19T22:46:44Z",
   "sources": [
     "Reuters",
     "AP",
@@ -45,6 +45,56 @@
       "headline": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
       "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
       "summary": "Wired headphones and digital cameras are experiencing a resurgence in popularity, indicating a growing trend towards retro technology. This comeback suggests that these older technologies may be entering a new phase of growth.",
+      "industries": [
+        {
+          "sector": "Consumer Goods",
+          "sub_industry": "Electronic Equipment",
+          "confidence": 85,
+          "direction": "up"
+        },
+        {
+          "sector": "Technology",
+          "sub_industry": "Multimedia & Graphics Software",
+          "confidence": 30,
+          "direction": "up"
+        },
+        {
+          "sector": "Services",
+          "sub_industry": "Consumer Services",
+          "confidence": 25,
+          "direction": "up"
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "type": "stock",
+          "confidence": 85,
+          "direction": "up",
+          "rationale": "Mapped from Electronic Equipment (Consumer Goods).",
+          "hist_range_1d": null,
+          "hist_range_5d": null
+        },
+        {
+          "ticker": "QCOM",
+          "name": "Qualcomm",
+          "type": "stock",
+          "confidence": 85,
+          "direction": "up",
+          "rationale": "Mapped from Electronic Equipment (Consumer Goods).",
+          "hist_range_1d": null,
+          "hist_range_5d": null
+        }
+      ]
+    },
+    {
+      "id": "3e3905e0751b",
+      "time": "2026-12-19T15:13:00Z",
+      "source": "MarketWatch",
+      "headline": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+      "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "summary": "Wired headphones and digital cameras are experiencing a resurgence in popularity, indicating a growing trend towards 'retro tech'. This comeback is seen as the beginning of a sustained revival for these older technologies.",
       "industries": [
         {
           "sector": "Consumer Goods",
@@ -12289,102 +12339,9 @@
           "hist_range_5d": null
         }
       ]
-    },
-    {
-      "id": "232d0def3331",
-      "time": "2026-12-17T15:08:00Z",
-      "source": "MarketWatch",
-      "headline": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-      "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-      "summary": "Moderna's stock experienced a significant increase following the announcement of encouraging results from a bladder cancer vaccine developed in partnership with Merck. This development signals potential progress in oncology treatments and a new avenue for revenue for the involved pharmaceutical companies.",
-      "industries": [
-        {
-          "sector": "Health Care",
-          "sub_industry": "Biotechnology",
-          "confidence": 95,
-          "direction": "up"
-        },
-        {
-          "sector": "Health Care",
-          "sub_industry": "Drug Manufacturers—Major",
-          "confidence": 80,
-          "direction": "up"
-        },
-        {
-          "sector": "Health Care",
-          "sub_industry": "Drug Manufacturers—Other",
-          "confidence": 80,
-          "direction": "up"
-        },
-        {
-          "sector": "Health Care",
-          "sub_industry": "Specialized Health Services",
-          "confidence": 45,
-          "direction": "up"
-        },
-        {
-          "sector": "Health Care",
-          "sub_industry": "Medical Appliances & Equipment",
-          "confidence": 25,
-          "direction": "up"
-        }
-      ],
-      "tickers": [
-        {
-          "ticker": "LLY",
-          "name": "Eli Lilly",
-          "type": "stock",
-          "confidence": 95,
-          "direction": "up",
-          "rationale": "Mapped from Biotechnology (Health Care).",
-          "hist_range_1d": null,
-          "hist_range_5d": null
-        },
-        {
-          "ticker": "MRNA",
-          "name": "Moderna",
-          "type": "stock",
-          "confidence": 95,
-          "direction": "up",
-          "rationale": "Mapped from Biotechnology (Health Care).",
-          "hist_range_1d": null,
-          "hist_range_5d": null
-        },
-        {
-          "ticker": "XBI",
-          "name": "SPDR Biotech ETF",
-          "type": "etf",
-          "confidence": 95,
-          "direction": "up",
-          "rationale": "Mapped from Biotechnology (Health Care).",
-          "hist_range_1d": null,
-          "hist_range_5d": null
-        },
-        {
-          "ticker": "PFE",
-          "name": "Pfizer",
-          "type": "stock",
-          "confidence": 80,
-          "direction": "up",
-          "rationale": "Mapped from Drug Manufacturers—Major (Health Care).",
-          "hist_range_1d": null,
-          "hist_range_5d": null
-        },
-        {
-          "ticker": "NVO",
-          "name": "Novo Nordisk ADR",
-          "type": "adr",
-          "confidence": 80,
-          "direction": "up",
-          "rationale": "Mapped from Drug Manufacturers—Other (Health Care).",
-          "hist_range_1d": null,
-          "hist_range_5d": null
-        }
-      ]
     }
   ],
   "seen": [
-    "23a1b7e91e3c",
     "39b28bc462b6",
     "9deccf5848fe",
     "09357ed7ab25",
@@ -13383,6 +13340,7 @@
     "0a2c62131ab0",
     "29d818bc42d7",
     "56d827547aa0",
-    "4c3c03009ed4"
+    "4c3c03009ed4",
+    "3e3905e0751b"
   ]
 }
