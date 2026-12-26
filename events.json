@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T14:00:41Z",
+  "updated": "2026-12-26T18:45:29Z",
   "sources": [
     "Reuters",
     "AP",
@@ -9,6 +9,50 @@
   ],
   "count": 50,
   "events": [
+    {
+      "id": "1a97c98bc006",
+      "time": "2026-12-26T17:56:00Z",
+      "source": "MarketWatch",
+      "headline": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "summary": "The IRS allows individuals to gift up to $19,000 tax-free annually, but family dynamics and unspoken expectations can complicate the process. This can lead to disputes and potential financial strain within families.",
+      "industries": [
+        {
+          "sector": "Financial",
+          "sub_industry": "Asset Management",
+          "confidence": 30,
+          "direction": "up"
+        },
+        {
+          "sector": "Financial",
+          "sub_industry": "Life Insurance",
+          "confidence": 25,
+          "direction": "up"
+        }
+      ],
+      "tickers": [
+        {
+          "ticker": "BLK",
+          "name": "BlackRock",
+          "type": "stock",
+          "confidence": 30,
+          "direction": "up",
+          "rationale": "Mapped from Asset Management (Financial).",
+          "hist_range_1d": null,
+          "hist_range_5d": null
+        },
+        {
+          "ticker": "GS",
+          "name": "Goldman Sachs",
+          "type": "stock",
+          "confidence": 30,
+          "direction": "up",
+          "rationale": "Mapped from Asset Management (Financial).",
+          "hist_range_1d": null,
+          "hist_range_5d": null
+        }
+      ]
+    },
     {
       "id": "8139ca539bf2",
       "time": "2026-12-26T13:01:00Z",
@@ -10732,72 +10776,9 @@
           "hist_range_5d": null
         }
       ]
-    },
-    {
-      "id": "d689cb786b3d",
-      "time": "2026-12-22T13:01:00Z",
-      "source": "MarketWatch",
-      "headline": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-      "url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-      "summary": "The article suggests that current market conditions present a favorable opportunity for stock purchases, highlighting three specific stocks that company insiders are reportedly investing in.",
-      "industries": [
-        {
-          "sector": "Financial",
-          "sub_industry": "Asset Management",
-          "confidence": 70,
-          "direction": "up"
-        },
-        {
-          "sector": "Financial",
-          "sub_industry": "Investment Brokerage—Regional",
-          "confidence": 65,
-          "direction": "up"
-        },
-        {
-          "sector": "Financial",
-          "sub_industry": "Diversified Investments",
-          "confidence": 60,
-          "direction": "up"
-        },
-        {
-          "sector": "Technology",
-          "sub_industry": "Internet Information Providers",
-          "confidence": 30,
-          "direction": "up"
-        },
-        {
-          "sector": "Technology",
-          "sub_industry": "Information Technology Services",
-          "confidence": 25,
-          "direction": "up"
-        }
-      ],
-      "tickers": [
-        {
-          "ticker": "BLK",
-          "name": "BlackRock",
-          "type": "stock",
-          "confidence": 70,
-          "direction": "up",
-          "rationale": "Mapped from Asset Management (Financial).",
-          "hist_range_1d": null,
-          "hist_range_5d": null
-        },
-        {
-          "ticker": "GS",
-          "name": "Goldman Sachs",
-          "type": "stock",
-          "confidence": 70,
-          "direction": "up",
-          "rationale": "Mapped from Asset Management (Financial).",
-          "hist_range_1d": null,
-          "hist_range_5d": null
-        }
-      ]
     }
   ],
   "seen": [
-    "eebb7b019264",
     "a5b8ccf2c298",
     "3c4d5de98b0f",
     "83388df5ed22",
@@ -11796,6 +11777,7 @@
     "48e224c900dd",
     "2f0283b16214",
     "01dc179c2748",
-    "8139ca539bf2"
+    "8139ca539bf2",
+    "1a97c98bc006"
   ]
 }
